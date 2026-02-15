@@ -1,5 +1,10 @@
-## Hi there 👋
+Undergraduate student studying performance optimisation.
 
+Languages: C++, Go.
+
+Interests: Network Systems, OS Internals
+
+[Notes](https://aenlemmea.github.io/)
 <!--
 **aenlemmea/aenlemmea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
