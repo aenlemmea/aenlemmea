@@ -1,8 +1,8 @@
-Undergraduate student studying performance optimisation.
+Undergraduate student.
 
 Languages: C++, Go.
 
-Interests: Network Systems, OS Internals
+Interests: Network Systems, OS Internals.
 
 [Notes](https://aenlemmea.github.io/)
 <!--
