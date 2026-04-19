@@ -1,6 +1,6 @@
 Undergraduate student.
 
-Languages: C++, Go.
+Languages: C#, PowerShell
 
 Interests: Network Systems, OS Internals.
 
