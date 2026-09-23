@@ -1,7 +1,5 @@
 Undergraduate student.
 
-Languages: C#, PowerShell
-
 Interests: Network Systems, OS Internals.
 
 [Notes](https://aenlemmea.github.io/)
